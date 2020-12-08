@@ -1,1 +1,1 @@
-Visit [waterlava.github.io/dice-roller] instead as we have not created a wiki yet.
+Visit [waterlava.github.io/dice-roller](waterlava.github.io/dice-roller) instead as we have not created a wiki yet.
