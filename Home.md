@@ -1,1 +1,1 @@
-Welcome to the dice-roller wiki!
+Visit waterlava.github.io/dice-roller instead as we have not created a wiki yet.
